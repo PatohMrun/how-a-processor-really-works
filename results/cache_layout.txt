@@ -1,0 +1,5 @@
+Reported by Windows (GetLogicalProcessorInformationEx) on the Intel Core i5-8265U, 2026-12-28
+L1 data 32 KiB, 8-way, 64-byte line x4
+L1 instruction 32 KiB, 8-way, 64-byte line x4
+L2 unified 256 KiB, 4-way, 64-byte line x4
+L3 unified 6144 KiB, 12-way, 64-byte line x1
